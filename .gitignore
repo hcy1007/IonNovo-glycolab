@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Model weights / checkpoints (large binaries)
+*.h5
+*.hdf5
+*.npz
+*.weights
+
+# Training outputs
+training_history.png
+training_history.pdf
+
+# OS / editors
+.DS_Store
+Thumbs.db
